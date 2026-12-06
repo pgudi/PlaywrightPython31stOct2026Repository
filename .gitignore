@@ -2,3 +2,4 @@
 
 accessspecifier/./.venv/
 webautomation/./.venv/
+webautomation/tests/__pycache__/
