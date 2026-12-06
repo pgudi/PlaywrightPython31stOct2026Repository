@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function showAlert(){
+            alert("Welcome to Playwright Python Learning!!")
+            document.getElementById("result").innerHTML="Result: Clicked on OK Button"
+        }
+
+        function showConfirm(){
+            let status1=confirm("Do you want to Delete the Record?")
+            if(status1==true){
+                document.getElementById("result").innerHTML="Result: Clicked on OK Button"
+            }else{
+                document.getElementById("result").innerHTML="Result: Clicked on Cancel Button"
+            }
+        }
+
+        function showPrompt(){
+            let input=prompt("Enter the Aumation Tool Name For Web application:")
+            if(input==null){
+                document.getElementById("result").innerHTML="Result: Clicked on Cancel Button"
+            }else if(input==""){
+                document.getElementById("result").innerHTML="Result: Without Entering Input,Clicked on OK Button"
+            }else{
+                document.getElementById("result").innerHTML="Result: "+input
+            }
+            
+        }
+    </script>
+</head>
+<body>
+    <h2 align="center">alert(), confirm(), prompt() dialogs</h2>
+
+    <button name="simple alert" onclick="showAlert()">Simple JS Alert</button> <br><br>
+    <button name="confirm alert" onclick="showConfirm()">Confirm JS Alert</button> <br><br>
+    <button name="prompt alert" onclick="showPrompt()">Prompt JS Alert</button> <br><br>
+    <h4>Output</h4>
+    <p id="result">Click on buttons to View Output</p>
+</body>
+</html>
